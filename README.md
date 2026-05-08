@@ -1,1 +1,35 @@
-<img width="437" height="99" alt="image" src="https://github.com/user-attachments/assets/a0f97291-109e-4d7b-8299-77a2150ad7c8" />
+# 簡易電子琴
+
+這是一個簡易電子琴程式。  
+程式利用不同的聲音頻率來模擬鋼琴音階，透過 Windows 的 `Beep()` 函式播放 Do、Re、Mi、Fa、Sol、La、Si 以及高音 Do 等音階。
+
+使用者可以透過按鈕播放不同音階，並且在視窗縮放時，按鈕大小也會跟著自動調整。
+
+---
+
+## 功能介紹
+
+- 點擊按鈕播放音階
+- 利用不同頻率模擬音階聲音
+- 支援 Do ~ 高音 Do
+- 視窗縮放時自動調整按鈕大小
+- 關閉程式前顯示確認訊息
+
+---
+
+## 執行方式
+
+1. 執行程式
+2. 點擊音階按鈕即可播放聲音
+
+---
+
+## 程式畫面
+
+<img width="437" height="99" alt="image" src="https://github.com/user-attachments/assets/2ed85bad-b3aa-4019-bf47-b9d61e77bf16" />
+
+---
+
+### 使用 Beep() 播放聲音
+
+
