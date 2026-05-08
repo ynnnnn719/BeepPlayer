@@ -14,6 +14,7 @@
 - 支援 Do ~ 高音 Do
 - 視窗縮放時自動調整按鈕大小
 - 關閉程式前顯示確認訊息
+- 使用 Beep() 播放聲音
 
 ---
 
@@ -27,9 +28,5 @@
 ## 程式畫面
 
 <img width="437" height="99" alt="image" src="https://github.com/user-attachments/assets/2ed85bad-b3aa-4019-bf47-b9d61e77bf16" />
-
----
-
-### 使用 Beep() 播放聲音
 
 
